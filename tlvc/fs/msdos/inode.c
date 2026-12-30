@@ -97,6 +97,7 @@ struct msdos_devdir_entry devnods[DEVDIR_SIZE] = {
     { "wd0",	S_IFCHR | 0644, MKDEV(9, 1) },
     { "3c0",	S_IFCHR | 0644, MKDEV(9, 2) },
     { "ee0",	S_IFCHR | 0644, MKDEV(9, 3) },
+    { "le0",	S_IFCHR | 0644, MKDEV(9, 4) },
 #endif
 };
 #endif

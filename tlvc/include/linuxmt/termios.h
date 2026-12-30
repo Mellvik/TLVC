@@ -69,6 +69,7 @@
 
 #define TIOCGETP	(__V7SGTTY_MAJ+0x8)	/* For unix v7/early BSD emul */
 #define TIOCSETP	(__V7SGTTY_MAJ+0x9)
+#define TIOCSETN	(__V7SGTTY_MAJ+0xA)	/* set without flush */
 #define TCGETS_V7	TIOCGETP
 #define TCSETS_V7	TIOCSETP
 

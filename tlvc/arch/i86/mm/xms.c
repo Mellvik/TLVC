@@ -15,6 +15,8 @@
 #define KB_TO_LINADDR(x)	((long_t)(x)<<10)
 #define LINADDR_TO_KB(x)	((word_t)((x)>>10))
 
+//#define XMS_SIZEUP	/* if XMS doesn't start at 1M, enable this. */
+
 #ifdef CONFIG_FS_XMS
 
 extern int xms_size;	/* Total XMS size, may be less than reported by BIOS, k bytes */

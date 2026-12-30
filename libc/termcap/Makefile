@@ -1,9 +1,11 @@
 # Makefile of /libc/termcap module
+
+COMPILER ?= ia16
+LIB ?= out.a
+
 include $(TOPDIR)/libc/Makefile.inc
-
-#EMACS	= yes
-
-LIB	= out.a
+#include $(TOPDIR)/libc/$(COMPILER).inc
+LIBOBJS=$(OBJS)
 
 OBJS = \
 	entry.o \
@@ -15,27 +17,22 @@ OBJS = \
 	tgetst1.o \
 	tgetstr.o \
 	tgoto.o \
-	tp-main.o \
 	tparam.o \
 	tparam1.o \
 	tputs.o \
 	xmalloc.o \
 	xrealloc.o \
 
-ifeq "$(EMACS)" "yes"
-	CFLAGS += -Demcas
-endif
-
-#CFLAGS	+= -DDEBUG
-#CFLAGS	+= -DTIOCGWINSZ
-#CFLAGS	+= -DNO_ARG_ARRAY
-#CFLAGS	+= -DHAVE_CONFIG_H
+#DEFINES += -DDEBUG
+#DEFINES += -DTIOCGWINSZ
+#DEFINES += -DNO_ARG_ARRAY
+#DEFINES += -DHAVE_CONFIG_H
 
 all: $(LIB)
 
-$(LIB): $(OBJS)
+$(LIB): $(LIBOBJS)
 	$(RM) $@
-	$(AR) $(ARFLAGS_SUB) $@ $^
+	$(AR) $(ARFLAGS_SUB) $@ $(LIBOBJS)
 
 TC_OBJS = termcap.o
 

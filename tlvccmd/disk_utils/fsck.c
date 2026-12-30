@@ -874,12 +874,12 @@ void check_counts(void)
 		if (!zone_count[i]) {
 			if (bad_zone(i))
 				continue;
-			printf("Zone %d: marked in use, no file uses it.",i);
+			printf("Zone %u: marked in use, no file uses it.",i);
 			if (ask(" Unmark",1))
 				unmark_zone(i);
 			continue;
 		}
-		printf("Zone %d: %sin use, counted=%d\n",
+		printf("Zone %u: %sin use, counted=%d\n",
 		i,zone_in_use(i)?"":"not ",zone_count[i]);
 	}
 }

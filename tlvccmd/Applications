@@ -167,7 +167,7 @@ disk_utils/fdisk				:be-diskutil	:360k
 tui/cons                        :tui                            :1440k
 tui/ttyinfo                     :tui                            :1440k
 #tui/sl                          :tui
-busyelks/busyelks				:busyelks
+#busyelks/busyelks				:busyelks
 inet/httpd/sample_index.html	::var/www/index.html	:net
 ktcp/ktcp						:net
 inet/nettools/netstat			:net
